@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multi Timezone</title>
+    <link rel="stylesheet" href="clock-style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🕐 Global Time Zone Clock</h1>
+            <p>Current time across different time zones</p>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Search timezone..." class="search-box">
+            <button id="add-timezone-btn" class="add-btn">+ Add Timezone</button>
+            <button id="24hour-toggle" class="toggle-btn">24 Hour Format</button>
+        </div>
+
+        <div class="timezone-modal" id="timezone-modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Select a Timezone</h2>
+                <input type="text" id="modal-search" placeholder="Search timezones...">
+                <div class="timezone-list" id="timezone-list"></div>
+            </div>
+        </div>
+
+        <div class="clocks-container" id="clocks-container">
+            <!-- Clock cards will be inserted here -->
+        </div>
+
+        <div class="preset-timezones">
+            <h3>Quick Add:</h3>
+            <button class="preset-btn" data-tz="America/New_York">New York (EST)</button>
+            <button class="preset-btn" data-tz="Europe/London">London (GMT)</button>
+            <button class="preset-btn" data-tz="Europe/Paris">Paris (CET)</button>
+            <button class="preset-btn" data-tz="Asia/Tokyo">Tokyo (JST)</button>
+            <button class="preset-btn" data-tz="Australia/Sydney">Sydney (AEDT)</button>
+            <button class="preset-btn" data-tz="Asia/Dubai">Dubai (GST)</button>
+            <button class="preset-btn" data-tz="Asia/Singapore">Singapore (SGT)</button>
+            <button class="preset-btn" data-tz="America/Los_Angeles">Los Angeles (PST)</button>
+        </div>
+    </div>
+
+    <script src="clock-script.js"></script>
+</body>
+</html>
